@@ -73,7 +73,9 @@ def extra_css() -> str:
         + "s ease-in-out infinite}"
         + ".s{filter:drop-shadow(0 0 2.4px var(--cs))}"
         + "@media (prefers-reduced-motion:reduce){"
-        + ".c,.s,.u,.idle{animation:none!important;filter:none!important;opacity:1}"
+        + ":root:not(:target) .c,:root:not(:target) .s,"
+        + ":root:not(:target) .u,:root:not(:target) .idle"
+        + "{animation:none!important;filter:none!important;opacity:1}"
         + "}"
     )
 
@@ -89,9 +91,22 @@ def patch_empty(match: re.Match[str]) -> str:
     )
 
 
+def enable_playback_link(svg: str) -> str:
+    """Allow explicit playback via #play without overriding visitors' defaults."""
+    if not re.search(r'<svg\b[^>]*\bid="play"', svg):
+        svg = svg.replace("<svg ", '<svg id="play" ', 1)
+    # Upgrade previously processed SVGs as well as newly generated files.
+    return svg.replace(
+        ".c,.s,.u,.idle{animation:none!important;filter:none!important;opacity:1}",
+        ":root:not(:target) .c,:root:not(:target) .s,"
+        ":root:not(:target) .u,:root:not(:target) .idle"
+        "{animation:none!important;filter:none!important;opacity:1}",
+    )
+
+
 def transform(svg: str) -> str:
     if BREATHE_MARK in svg:
-        return svg
+        return enable_playback_link(svg)
     style_start = svg.find("<style>")
     style_end = svg.find("</style>")
     if style_start < 0 or style_end < 0:
@@ -130,7 +145,7 @@ def transform(svg: str) -> str:
         raise SystemExit(
             f"patch incompleto: kf={n_kf} c={n_c} s={n_s} u={n_u} idle={n_idle}"
         )
-    return body
+    return enable_playback_link(body)
 
 
 def main(argv: list[str]) -> None:

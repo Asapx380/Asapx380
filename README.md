@@ -74,11 +74,17 @@ CRM voltado à **prospecção de negócios locais**, com organização de briefi
 Um registro da minha jornada de construção e aprendizado por aqui.
 
 <p align="center">
+  <a href="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake-dark.svg?v=2#play">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake.svg" alt="Animação das contribuições de Asapx380 no GitHub, em tons de roxo." width="880" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake-dark.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake.svg?v=2" alt="Animação das contribuições de Asapx380 no GitHub, em tons de roxo. Clique para reproduzir." width="880" />
   </picture>
+  </a>
 </p>
+
+Animação pausada? **[▶ Reproduzir cobrinha](https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake-dark.svg?v=2#play)** · [Versão clara](https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake.svg?v=2#play)
+
+Se o sistema estiver configurado para reduzir movimento, a animação só começa ao abrir um dos links acima.
 
 ## Contato
 
