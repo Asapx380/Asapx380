@@ -32,13 +32,13 @@ Uma seleção da minha trajetória até aqui, com código e aplicações para ex
 | --- | --- | --- |
 | **Briaspas Scale** | CRM de prospecção, briefings e publicação de sites para negócios locais. | [Código](https://github.com/Asapx380/briaspas-scale) · [Aplicação](https://briaspas-scale.vercel.app) |
 | **Sorteio Pix IBPM** | Projeto voluntário de sorteio online com integração Pix e Firebase. | [Código](https://github.com/Asapx380/pix-raffle-web) · [Aplicação](https://sorteio-kit-natura-ibpm.netlify.app/) |
-| **Forja AI** | Gerador de landing pages com IA a partir de um briefing. | [Código](https://github.com/Asapx380/ai-landing-page-generator) · [Aplicação](https://forjaai.netlify.app/) |
+| **Forja AI** | Gerador de landing pages com IA a partir de um briefing. | [Código](https://github.com/Asapx380/ai-landing-page-generator) |
 | **câmbio64** | Conversor de moedas com taxas atualizadas e gráfico histórico. | [Código](https://github.com/Asapx380/currency-converter) · [Aplicação](https://cambio64.netlify.app/) |
 
 <details>
   <summary>Outros projetos e estudos</summary>
 
-- [Mapa de estudos](https://github.com/Asapx380/mapa-estudos-web-9f4c2a) — conceitos de desenvolvimento web.
+- [Mapa de estudos](https://github.com/Asapx380/mapa-estudos-web-9f4c2a) — conceitos de desenvolvimento web. [Abrir mapa](https://asapx380.github.io/mapa-estudos-web-9f4c2a/)
 - [Gabriela Ramos Odontologia](https://github.com/Asapx380/stitch_dental_clinic_design_system) — landing page para uma clínica odontológica.
 - [Responsive Web Playground](https://github.com/Asapx380/responsive-web-playground) — estudos de composição e responsividade.
 
