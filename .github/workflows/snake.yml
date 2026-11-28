@@ -26,8 +26,8 @@ jobs:
         with:
           github_user_name: Asapx380
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23C45C26&color_dots=%23EDE6DA,%23E8C4A0,%23D4783A,%23C45C26,%238C3A1A
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E8A15A&color_dots=%231A1612,%233D2A1F,%238C4A32,%23C45C26,%23E8A15A
+            dist/github-contribution-grid-snake.svg?color_snake=%237C3AED&color_dots=%23EEE6FC,%23DDD0F7,%23B895EF,%239461E5,%237C3AED
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23C4A3FF&color_dots=%23151020,%23302449,%23583B80,%23865BC2,%23C4A3FF
 
       - name: Dar pulso à grade
         run: python3 scripts/breathe-snake.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg

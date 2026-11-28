@@ -1,79 +1,87 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img src="assets/hero-light.svg" alt="Wesley Luther, front-end. React, TypeScript e CSS. Engenharia de Software. Aberto a estágio." width="880" />
+    <img src="assets/hero-light.svg" alt="Wesley Luther — desenvolvedor front-end. React, TypeScript e CSS. Estudante de Engenharia de Software, aberto a estágio." width="880" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wesley-luther-dev/">LinkedIn</a>
-  ·
-  <a href="mailto:wesleyluther830@gmail.com">wesleyluther830@gmail.com</a>
-  ·
-  <a href="https://briaspas-scale.vercel.app">Briaspas Scale</a>
+  <a href="https://www.linkedin.com/in/wesley-luther-dev/">LinkedIn</a> ·
+  <a href="mailto:wesleyluther830@gmail.com">E-mail</a> ·
+  <a href="https://briaspas-scale.vercel.app">Conheça o Briaspas Scale</a>
 </p>
 
-<img src="assets/sec-sistema.svg" alt="Sistema" width="880" />
+<p align="center">
+  <a href="#sobre">Sobre</a> · <a href="#tecnologias">Tecnologias</a> · <a href="#projetos-em-destaque">Projetos</a> · <a href="#outros-projetos">Outros projetos</a> · <a href="#contribuições">Contribuições</a> · <a href="#contato">Contato</a>
+</p>
 
-Construo interfaces com hierarquia, tipo e cor — React, TypeScript e CSS — e publico o que dá para abrir e avaliar. Estudante de Engenharia de Software. Aberto a estágio de front-end, remoto ou híbrido.
+## Sobre
 
-<img src="assets/stack.svg" alt="React, TypeScript, CSS, Next.js, HTML, Git" width="880" />
+Sou **Wesley Luther**, estudante de **Engenharia de Software** e desenvolvedor com foco em **front-end**. Construo interfaces com React, TypeScript e CSS, com atenção à hierarquia visual, à responsividade e à experiência de uso.
 
-<img src="assets/sec-agora.svg" alt="Agora" width="880" />
+Meus projetos vão de ferramentas de uso cotidiano a aplicações com integrações e serviços de back-end. Gosto de transformar ideias em interfaces que você pode abrir, explorar e avaliar.
+
+**Busco estágio em front-end**, remoto ou híbrido.
+
+## Tecnologias
+
+<img src="assets/stack.svg" alt="React, TypeScript, CSS, Next.js, HTML e Git" width="488" />
+
+- **Interfaces:** React, Next.js, TypeScript, JavaScript, HTML e CSS.
+- **Integrações nos projetos:** Supabase, Firebase, APIs e Netlify Functions.
+- **Ferramentas:** Git, GitHub e Vite.
+
+## Projetos em destaque
+
+### Briaspas Scale
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/produto-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/produto-light.svg" />
-  <img src="assets/produto-light.svg" alt="Briaspas Scale, CRM de prospecção para negócios locais. Ao vivo. Criar site em breve." width="880" />
+  <img src="assets/produto-light.svg" alt="Briaspas Scale — CRM de prospecção para negócios locais. Next.js, TypeScript e Supabase." width="880" />
 </picture>
 
-[Abrir produto](https://briaspas-scale.vercel.app) · [Código](https://github.com/Asapx380/briaspas-scale)
+CRM voltado à **prospecção de negócios locais**, com organização de briefings e publicação de sites.
 
-<img src="assets/sec-trabalho.svg" alt="Trabalho" width="880" />
+**Stack:** Next.js · TypeScript · Supabase
+
+[Explorar aplicação](https://briaspas-scale.vercel.app) · [Ver repositório](https://github.com/Asapx380/briaspas-scale)
+
+### Mais aplicações para explorar
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/trabalho-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/trabalho-light.svg" />
-  <img src="assets/trabalho-light.svg" alt="Três trabalhos: câmbio64, Sorteio Pix IBPM e Forja AI." width="880" />
+  <img src="assets/trabalho-light.svg" alt="Projetos selecionados: câmbio64, Sorteio Pix IBPM e Forja AI. Descrições e links na tabela abaixo." width="880" />
 </picture>
 
-<p align="center">
-  <a href="https://cambio64.netlify.app/">Demo câmbio64</a> · <a href="https://github.com/Asapx380/currency-converter">Código</a>
-  &nbsp;·&nbsp;
-  <a href="https://sorteio-kit-natura-ibpm.netlify.app/">Demo Sorteio Pix</a> · <a href="https://github.com/Asapx380/pix-raffle-web">Código</a>
-  &nbsp;·&nbsp;
-  <a href="https://forjaai.netlify.app/">Demo Forja AI</a> · <a href="https://github.com/Asapx380/ai-landing-page-generator">Código</a>
-</p>
+| Projeto | O que você encontra | Stack | Explore |
+| --- | --- | --- | --- |
+| **câmbio64** | Conversor de moedas com taxas atualizadas, gráfico histórico e interface responsiva. | React, TypeScript, Vite | [Demo](https://cambio64.netlify.app/) · [Código](https://github.com/Asapx380/currency-converter) |
+| **Sorteio Pix IBPM** | Projeto voluntário de sorteio online com integração Pix e Firebase. | JavaScript, Firebase | [Demo](https://sorteio-kit-natura-ibpm.netlify.app/) · [Código](https://github.com/Asapx380/pix-raffle-web) |
+| **Forja AI** | Gerador de landing pages com IA a partir de um briefing. | JavaScript, Netlify Functions | [Demo](https://forjaai.netlify.app/) · [Código](https://github.com/Asapx380/ai-landing-page-generator) |
 
-## Catálogo de projetos
+## Outros projetos
 
-| Projeto | Foco | Tecnologias |
+| Projeto | Proposta | Tecnologias |
 | --- | --- | --- |
-| [Briaspas Scale](https://github.com/Asapx380/briaspas-scale) | CRM e prospecção para negócios locais | Next.js, TypeScript, Supabase |
-| [câmbio64](https://github.com/Asapx380/currency-converter) | Conversão de moedas e histórico de taxas | React, TypeScript, Vite |
-| [Forja AI](https://github.com/Asapx380/ai-landing-page-generator) | Rascunhos de landing pages com IA | JavaScript, Netlify Functions |
-| [Sorteio Pix IBPM](https://github.com/Asapx380/pix-raffle-web) | Rifa beneficente e integrações | JavaScript, Firebase |
-| [Mapa de estudos](https://github.com/Asapx380/mapa-estudos-web-9f4c2a) | Consulta de conceitos de desenvolvimento web | HTML, CSS, JavaScript |
-| [Gabriela Ramos Odontologia](https://github.com/Asapx380/stitch_dental_clinic_design_system) | Landing page odontológica | HTML, Tailwind CSS, JavaScript |
-| [Responsive Web Playground](https://github.com/Asapx380/responsive-web-playground) | Prática de layout responsivo | HTML, CSS |
+| [Mapa de estudos](https://github.com/Asapx380/mapa-estudos-web-9f4c2a) | Mapa visual de conceitos e estudos de desenvolvimento web. | HTML, CSS, JavaScript |
+| [Gabriela Ramos Odontologia](https://github.com/Asapx380/stitch_dental_clinic_design_system) | Landing page para uma clínica odontológica. [Abrir site](https://drgrabrielaramos.vercel.app) | HTML, Tailwind CSS, JavaScript |
+| [Responsive Web Playground](https://github.com/Asapx380/responsive-web-playground) | Prática de composição e layouts responsivos. | HTML, CSS |
 
-Os READMEs de cada projeto descrevem a execução local e as validações disponíveis.
+[Ver todos os repositórios →](https://github.com/Asapx380?tab=repositories)
 
-<img src="assets/sec-trilha.svg" alt="Trilha" width="880" />
+## Contribuições
 
-Contribuições no GitHub — a cobrinha percorre a grade.
+Um registro da minha jornada de construção e aprendizado por aqui.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake.svg" />
-    <img alt="Animação das contribuições no GitHub, paleta cobre" src="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Asapx380/Asapx380/output/github-contribution-grid-snake.svg" alt="Animação das contribuições de Asapx380 no GitHub, em tons de roxo." width="880" />
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/wesley-luther-dev/">LinkedIn</a>
-  ·
-  <a href="mailto:wesleyluther830@gmail.com">wesleyluther830@gmail.com</a>
-</p>
+## Contato
+
+Vamos conversar sobre **estágio em front-end**, projetos e oportunidades de colaboração.
+
+**[LinkedIn](https://www.linkedin.com/in/wesley-luther-dev/)** · **[wesleyluther830@gmail.com](mailto:wesleyluther830@gmail.com)**
