@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <img src="assets/hero-light.svg" alt="Wesley Luther — foco em backend. C# em estudo e evolução para full stack. Engenharia de Software." width="880" />
+    <img src="assets/hero-light.svg" alt="Wesley Luther — desenvolvimento backend. Aplicações web e integrações. Engenharia de Software." width="880" />
   </picture>
 </p>
 
@@ -13,15 +13,16 @@
 
 ## Sobre
 
-Sou **Wesley Luther**, estudante de **Engenharia de Software**. Estou direcionando minha trajetória para o **desenvolvimento backend**, com estudos em **C#**, linguagem presente no meu ambiente de trabalho.
+Sou **Wesley Luther**, estudante de Engenharia de Software, com foco em **desenvolvimento backend**. Minha trajetória inclui aplicações web, construção de interfaces e integrações com APIs e serviços.
 
-Minha experiência construindo interfaces e integrando serviços é a base para essa nova etapa. O foco agora é aprofundar o backend e, em seguida, evoluir para uma atuação **full stack**.
+## Tecnologias
 
-## Foco atual
-
-- **Em estudo:** C# e fundamentos de desenvolvimento backend.
-- **Direção:** construção de aplicações completas, conectando lógica, dados e interfaces.
-- **Base dos projetos:** JavaScript, TypeScript, React e Next.js, com integrações usando Supabase, Firebase e APIs.
+| Área | Tecnologias |
+| --- | --- |
+| Backend | C# *(em estudo)* |
+| Web | JavaScript, TypeScript, React, Next.js, HTML e CSS |
+| Serviços e integrações | Supabase, Firebase e APIs |
+| Ferramentas | Git e GitHub |
 
 ## Projetos
 
